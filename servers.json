@@ -2,7 +2,7 @@
   "servers": [
     {
       "name": "Home NAS (Anisette)",
-      "address": "http://192.168.6.107:6969",
+      "address": "http://tun.162899.xyz:36969",
       "kind": 1
     },
     {
